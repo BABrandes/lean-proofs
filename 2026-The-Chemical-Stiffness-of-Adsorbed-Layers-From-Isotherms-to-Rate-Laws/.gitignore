@@ -1,0 +1,16 @@
+# Local Lake products, dependency checkouts and links
+/.lake/
+
+# Unpublished inputs. Keep any local manuscript and private data here.
+/Manuscript/*
+!/Manuscript/README.md
+/Private/
+
+# Local tools and operating systems
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+*.swp
+.env
+.env.*

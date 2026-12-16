@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these proofs, please cite the article."
+title: "The chemical stiffness of adsorbed layers: Lean 4 companion"
+type: software
+license: Apache-2.0
+version: 0.1.0
+authors:
+  - family-names: Brandes
+    given-names: Benedikt Axel
+    affiliation: "Aalborg University; Pioneer Center for Accelerating P2X Materials Discovery (CAPeX)"
+keywords:
+  - adsorption isotherms
+  - chemical stiffness
+  - rate laws
+  - Lean 4
+  - formal verification
+preferred-citation:
+  type: article
+  title: "The chemical stiffness of adsorbed layers: from isotherms to rate laws"
+  authors:
+    - family-names: Brandes
+      given-names: Benedikt Axel
+  journal: "Physical Chemistry Chemical Physics"
+  year: 2026
+  doi: 10.1039/d6cp03824g

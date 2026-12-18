@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these proofs, please cite the SSRN preprint."
+title: "Prosperity and the Exergy Harvest Ratio: Lean 4 companion"
+type: software
+license: Apache-2.0
+version: 0.1.0
+authors:
+  - family-names: Brandes
+    given-names: Benedikt Axel
+preferred-citation:
+  type: unpublished
+  title: "Prosperity and the Exergy Harvest Ratio"
+  authors:
+    - family-names: Brandes
+      given-names: Benedikt Axel
+  year: 2026
+  url: "https://ssrn.com/abstract=7804398"

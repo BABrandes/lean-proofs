@@ -1,0 +1,8 @@
+# Lake build products and dependency checkouts
+/.lake/
+.DS_Store
+
+# Track only the published preprint and use the repository-wide workflow.
+/Manuscript/*
+!/Manuscript/ssrn-7804398.pdf
+/.github/workflows/lean.yml
